@@ -1,0 +1,18 @@
+[project]
+name = "solarapp_datacleaning"
+version = "0.0.1"
+authors = [
+  { name="Pablo Botin", email="pablo.botin@nrel.gov" },
+]
+description = "Python pipeline for cleaning the data for the solar app annual performance review"
+readme = "README.md"
+requires-python = ">=3.9"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+license = "MIT"
+license-files = ["LICEN[CS]E*"]
+
+[project.urls]
+Homepage = "https://github.com/PabloBotinGP/SolarAPP-DataCleaning"
